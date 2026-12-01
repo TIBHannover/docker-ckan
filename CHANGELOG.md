@@ -8,6 +8,15 @@ Entries before this file was introduced are not reconstructed here; see the
 [GitHub releases](https://github.com/TIBHannover/docker-ckan/releases) and
 git tags for the earlier history.
 
+## [Unreleased]
+
+## [3.6.8]
+
+### Changed
+- `ckanext-dataset-transfer`: 1.1.2 → 1.1.3
+  - Added CKAN API support for publishing datasets directly to RADAR4Ing and the LUH Research Data Repository. 
+  - Added external LUH API-token management with masked credential display.
+
 ## [3.6.7]
 
 ### Changed
