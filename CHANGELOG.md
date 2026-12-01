@@ -10,6 +10,8 @@ git tags for the earlier history.
 
 ## [Unreleased]
 
+## [3.6.8]
+
 ### Changed
 - `ckanext-dataset-transfer`: 1.1.2 → 1.1.3
   - Added CKAN API support for publishing datasets directly to RADAR4Ing and the LUH Research Data Repository. 
